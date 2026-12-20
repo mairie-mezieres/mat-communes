@@ -32,6 +32,7 @@ Ce site **ne recopie pas** la documentation technique de MAT : il la complète e
 | Entraide | `entraide.html` | Lien vers les Discussions, 5 catégories, créer un compte GitHub en 3 écrans |
 | Webinaire | `webinaire.html` | Prochaine séance |
 | Nous rejoindre | `rejoindre.html` | Formulaire GitHub « Demande d’une commune » |
+| Une application pour votre commune | `proposer.html` | Page d’arrivée du mail qu’un habitant envoie à sa mairie depuis Territoires Avec Vous (hors de son territoire) : commune seule → MAT, intercommunalité → TAV. Hors menu. ⛔ **Ne pas la renommer** : son adresse est dans les mails déjà partis |
 | Licence | `licence.html` | L’EUPL 1.2 en cinq points |
 | Accessibilité | `accessibilite.html` | Déclaration d’accessibilité (obligatoire) |
 
@@ -101,7 +102,7 @@ fois la réponse relue. Les liens : `https://…` ou une page du site (`guide.ht
 - un lien interne cassé, un menu ou un pied de page différent d’une page à l’autre ;
 - une mention d’accessibilité qui contredirait la déclaration.
 
-La CI exécute ensuite **Lighthouse** sur les 9 pages : l’accessibilité doit rester à **100**.
+La CI exécute ensuite **Lighthouse** sur les 10 pages : l’accessibilité doit rester à **100**.
 
 Aucun framework, aucun bundler, aucune dépendance : HTML, CSS et JavaScript, polices
 auto-hébergées (`assets/fonts/`, licence OFL).
